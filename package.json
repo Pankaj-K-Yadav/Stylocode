@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
-    "dev:frontend": "cd frontend && npm run dev",
-    "dev:backend": "cd backend && npm run dev",
-    "build":    "vite build",
-    "start": "cd frontend && npm start"
-  },
+  "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+  "dev:frontend": "cd FRONTEND && npm run dev",
+  "dev:backend": "cd BACKEND && npm run dev",
+  "build": "cd FRONTEND && npm run build",
+  "start": "cd FRONTEND && npm start"
+},
   "dependencies": {
     "concurrently": "^8.2.2"
   },
